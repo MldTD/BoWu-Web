@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="注册成为博物会员，获取更多自然科普内容。">
+    <title>注册 - 博物</title>
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="img/博物logo.png" alt="博物杂志logo">
+                <span class="slogan">博学成就梦想 知识改变人生</span>
+            </div>
+            <nav class="nav">
+                <a href="index.html">首页</a>
+                <a href="index.html#media">新媒体</a>
+                <a href="index.html#content">杂志内容</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <h2 class="section-title">用户注册</h2>
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="username">用户名：</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">密码：</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <div class="form-group">
+                <label for="confirm-password">确认密码：</label>
+                <input type="password" id="confirm-password" name="confirm-password" required>
+            </div>
+
+            <div class="form-group">
+                <label>性别：</label>
+                <label><input type="radio" name="sex" value="nan">男</label>
+                <label><input type="radio" name="sex" value="nv">女</label>
+            </div>
+
+            <div class="form-group">
+                <label>兴趣：</label>
+                <label><input type="checkbox" name="interest" value="天文">天文</label>
+                <label><input type="checkbox" name="interest" value="地理">地理</label>
+                <label><input type="checkbox" name="interest" value="自然">自然</label>
+                <label><input type="checkbox" name="interest" value="科技">科技</label>
+            </div>
+
+            <div class="form-group">
+                <label for="city">城市：</label>
+                <select id="city" name="city">
+                    <option value="">-请选择城市-</option>
+                    <option value="北京">北京</option>
+                    <option value="天津">天津</option>
+                    <option value="上海">上海</option>
+                    <option value="河南">河南</option>
+                    <option value="河北">河北</option>
+                    <option value="黑龙江">黑龙江</option>
+                    <option value="内蒙古">内蒙古</option>
+                    <option value="吉林">吉林</option>
+                    <option value="辽宁">辽宁</option>
+                    <option value="山东">山东</option>
+                    <option value="浙江">浙江</option>
+                    <option value="江苏">江苏</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label class="agree-text">
+                    <input type="checkbox" name="agree" required>
+                    同意<a href="http://www.baidu.com" target="_blank" rel="noopener">服务条款</a>和<a href="http://www.baidu.com" target="_blank" rel="noopener">隐私权保护和个人信息利用政策</a>
+                </label>
+            </div>
+
+            <div class="form-actions">
+                <a href="index.html" class="btn">提交</a>
+                <button type="reset" class="btn">重置</button>
+            </div>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <a href="https://github.com/MldTD" target="_blank" rel="noopener">GitHub: MldTD</a>
+    </footer>
+</body>
+</html>
